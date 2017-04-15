@@ -13,7 +13,7 @@ This it description of diagrams provided by users during the second experiment.
 
 ## Data processing
 
-| Question ID | Incorrect | Correct but imprecise | Correct | Redundant	|
+| Question ID | Incorrect | Correct but not exact | Correct | Verbose |
 | --- | --- | --- | --- | --- |
 |90|1|1|5|3|	
 |68|||8|2|
@@ -26,8 +26,8 @@ This it description of diagrams provided by users during the second experiment.
 |4||3|5|2|
 |40|||6|4|
 |37|9|||1|
-||16|10|53|31|
-||0.146|0.09|0.48|0.2818|
+|TOTLE|16|10|53|31|
+|PERCENTAGE|14.5%|9.1%|48.2%|28.2%|
 
 Total numer of diagrams' descriptions: 110
 	
