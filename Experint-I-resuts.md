@@ -25,31 +25,31 @@
 |||Yaoundé|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F13|1|1|1|1|1|1||||||||
 |||Yaounde|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F13_cameroon_capital|1|1|1|1|1|1||||||||
 |||Yaoundé|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FCameroon_capital|1|1|1|1|1|1||||||||
-
-25|To which party does the mayor of Paris belong?|Socialist Party|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F33-kolchin|1|1|3|0.3333333333|1|0.5|0.5833333333|0.75|0.625|||||
-||?||0|1|0|0|0|0||||||||
-||Socialists party|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F25_parisMayor|1|1|1|1|1|1||||||||
-||socialist party|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fparis_mayor|1|1|1|1|1|1||||||||
-33|In which city did Nikos Kazantzakis die?|Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F33_-_kolchin|1|1|1|1|1|1|1|1|1|||||
-||Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fnk|1|1|1|1|1|1||||||||
-||Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F33_kazantzakisDeath|1|1|1|1|1|1||||||||
-||Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F132|1|1|1|1|1|1||||||||
-1|Who was the doctoral supervisor of Albert Einstein?|Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1_-_kolchin|1|1|1|1|1|1|0.75|0.75|0.75|||||
-||Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fak|1|1|1|1|1|1||||||||
+|25|To which party does the mayor of Paris belong?|Socialist Party|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F33-kolchin|1|1|3|0.3333333333|1|0.5|0.5833333333|0.75|0.625|||||
+|||?||0|1|0|0|0|0||||||||
+|||Socialists party|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F25_parisMayor|1|1|1|1|1|1||||||||
+|||socialist party|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fparis_mayor|1|1|1|1|1|1||||||||
+|33|In which city did Nikos Kazantzakis die?|Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F33_-_kolchin|1|1|1|1|1|1|1|1|1|||||
+|||Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fnk|1|1|1|1|1|1||||||||
+|||Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F33_kazantzakisDeath|1|1|1|1|1|1||||||||
+|||Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F132|1|1|1|1|1|1||||||||
+|1|Who was the doctoral supervisor of Albert Einstein?|Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1_-_kolchin|1|1|1|1|1|1|0.75|0.75|0.75|||||
+|||Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fak|1|1|1|1|1|1||||||||
 ||Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1|1|1|1|1|1|1||||||||
-||"Ernst Straus| Heinrich Friedrich Weber"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1_einstein_supervisor|0|1|2|0|0|0||||||||
-34|How many grand-children did Jacques Cousteau have?|4|https://wikidata.metaphacts.com/resource/wd:Q83233|4|4|4|1|1|1|0.95|1|0.9722222222|||||
-||4|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F34_diagram|4|4|4|1|1|1||||||||
-||5|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F34_How_many_grand-children_did_Jacques_Cousteau_have|4|4|5|0.8|1|0.8888888889||||||||
-||4|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcousteau-grandkids|4|4|4|1|1|1||||||||
-37|How many seats does the home stadium of FC Porto have?|50431|https://wikidata.metaphacts.com/resource/wd:Q36433|1|1|1|1|1|1|0.25|0.25|0.25|||||
-|||https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F37_diagram|0|1|0|0|0|0||||||||
-||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F37_How_many_seats_does_the_home_stadium_of_FC_Porto_have%3F|0|1|0|0|0|0||||||||
-||NA|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fporto|0|1|1|0|0|0||||||||
-90|Show me Hemingway's autobiography.|http://www.wikidata.org/entity/Q5711820|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fnr3|0|1|1|0|0|0|0|0|0|||||
-|||https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F90_diagram|0|1|66|0|0|0||||||||
-||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F90_Show_me_Hemingway%27s_autobiography.|0|1|0|0|0|0||||||||
-||NA|NA|0|1|0|0|0|0||||||||
+|||"Ernst Straus| Heinrich Friedrich Weber"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1_einstein_supervisor|0|1|2|0|0|0||||||||
+|34|How many grand-children did Jacques Cousteau have?|4|https://wikidata.metaphacts.com/resource/wd:Q83233|4|4|4|1|1|1|0.95|1|0.9722222222|||||
+|||4|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F34_diagram|4|4|4|1|1|1||||||||
+|||5|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F34_How_many_grand-children_did_Jacques_Cousteau_have|4|4|5|0.8|1|0.8888888889||||||||
+|||4|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcousteau-grandkids|4|4|4|1|1|1||||||||
+|37|How many seats does the home stadium of FC Porto have?|50431|https://wikidata.metaphacts.com/resource/wd:Q36433|1|1|1|1|1|1|0.25|0.25|0.25|||||
+||||https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F37_diagram|0|1|0|0|0|0||||||||
+|||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F37_How_many_seats_does_the_home_stadium_of_FC_Porto_have%3F|0|1|0|0|0|0||||||||
+|||NA|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fporto|0|1|1|0|0|0||||||||
+|90|Show me Hemingway's autobiography.|http://www.wikidata.org/entity/Q5711820|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fnr3|0|1|1|0|0|0|0|0|0|||||
+||||https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F90_diagram|0|1|66|0|0|0||||||||
+|||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F90_Show_me_Hemingway%27s_autobiography.|0|1|0|0|0|0||||||||
+|||NA|NA|0|1|0|0|0|0||||||||
+
 68|Who wrote the Game of Thrones theme?|Ramin Djawadi|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn4|1|1|1|1|1|1|0.5|0.5|0.5|||||
 ||Ramin Djawadi|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F68_diagram|1|1|1|1|1|1||||||||
 ||-|-|0|1|0|0|0|0||||||||
