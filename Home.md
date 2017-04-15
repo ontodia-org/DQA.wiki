@@ -1,0 +1,3 @@
+# van Gogh diagram
+https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVan_Gogh%27s_influences
+(firefox is preferable for review this diagram)
