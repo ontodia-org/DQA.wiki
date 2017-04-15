@@ -74,34 +74,34 @@
 |||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F23_diagram|1|1|1|1|1|1||||||||
 |||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F23_Who_created_Family_Guy%3F|1|1|1|1|1|1||||||||
 |||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fpeter-this-is-ridiculous|1|1|1|1|1|1||||||||
-
-50|How many moons does Mars have?|"Phobos| Deimos"|https://wikidata.metaphacts.com/resource/wd:Q111|2|2|2|1|1|1|1|1|1|||||
-||2|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_Diagram_QId50|2|2|2|1|1|1||||||||
-||"Phobos| Deimos"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F50|2|2|2|1|1|1||||||||
-||2|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F50-mars-moons|2|2|2|1|1|1||||||||
-64|How much did the Lego Movie cost?|||0|1|0|0|0|0|0.25|0.25|0.25|||||
-||unkown|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID64|0|1|1|0|0|0||||||||
-||60000000|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F64LegoMovieCost|1|1|1|1|1|1||||||||
-||unknown|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F64-lego-movie-cost-unknown|0|1|0|0|0|0||||||||
-98|In what city is the Heineken brewery?|Amsterdam|https://wikidata.metaphacts.com/resource/wd:Q180855|1|1|1|1|1|1|1|1|1|||||
-||Amsterdam|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_98|1|1|1|1|1|1||||||||
-||Amsterdam|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F98Heineken|1|1|1|1|1|1||||||||
-||Amsterdam|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F98-heineken-brewery|1|1|1|1|1|1||||||||
-4|Who was on the Apollo 11 mission?|"Neil Armstrong| Edwin Aldrin Jr.| Michael Collins"|https://wikidata.metaphacts.com/resource/wd:Q43653|3|3|3|1|1|1|1|1|1|||||
-||"Collins| Aldrin Jr. and Amstrong"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_4|3|3|3|1|1|1||||||||
-||"Neil Armstrong| Edwin Aldrin Jr.| Michael Collins"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F4Apollo11|3|3|3|1|1|1||||||||
-||"N. Armstrong| E. Aldrin Jr.| M. Collins"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F4-apollo-mission|3|3|3|1|1|1||||||||
-65|What was the original occupation of the inventor of Lego?|"entrepreneur| carpenter| joiner"|https://wikidata.metaphacts.com/resource/wd:Q364571|3|3|3|1|1|1|1|0.5833333333|0.7|||||
-||Carpenter|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_65|1|3|1|1|0.3333333333|0.5||||||||
-||carpenter|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F65occupationInventorOfLego|1|3|1|1|0.3333333333|0.5||||||||
-||joiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F65-lego-inventor-occupation|2|3|2|1|0.6666666667|0.8||||||||
-83|What movies does Jesse Eisenberg play in?|"To Rome with Love| The Social Network| Zombieland| 30 Minutes or Less| The Emperor's Club| Adventureland| The Village| Now You See Me| Get Real|Camp Hope| Cursed|The Squid and the Whale|The Hunting Party|Roger Dodger|Solitary Man|Free Samples|
- Holy Rollers|The Education of Charlie Banks|Rio 2| The Double| The Living Wake| Night Moves| 
- Why Stop Now| Batman v Superman: Dawn of Justice| American Ultra| Louder Than Bombs| 
- Now You See Me: The Second Act| Justice League| Café Society"|https://wikidata.metaphacts.com/resource/wd:Q219512|29|29|29|1|1|1|1|1|1|||||
+|50|How many moons does Mars have?|Phobos, Deimos|https://wikidata.metaphacts.com/resource/wd:Q111|2|2|2|1|1|1|1|1|1|||||
+|||2|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_Diagram_QId50|2|2|2|1|1|1||||||||
+|||Phobos, Deimos|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F50|2|2|2|1|1|1||||||||
+|||2|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F50-mars-moons|2|2|2|1|1|1||||||||
+|64|How much did the Lego Movie cost?|||0|1|0|0|0|0|0.25|0.25|0.25|||||
+|||unkown|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID64|0|1|1|0|0|0||||||||
+|||60000000|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F64LegoMovieCost|1|1|1|1|1|1||||||||
+|||unknown|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F64-lego-movie-cost-unknown|0|1|0|0|0|0||||||||
+|98|In what city is the Heineken brewery?|Amsterdam|https://wikidata.metaphacts.com/resource/wd:Q180855|1|1|1|1|1|1|1|1|1|||||
+|||Amsterdam|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_98|1|1|1|1|1|1||||||||
+|||Amsterdam|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F98Heineken|1|1|1|1|1|1||||||||
+|||Amsterdam|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F98-heineken-brewery|1|1|1|1|1|1||||||||
+|4|Who was on the Apollo 11 mission?|Neil Armstrong, Edwin Aldrin Jr., Michael Collins|https://wikidata.metaphacts.com/resource/wd:Q43653|3|3|3|1|1|1|1|1|1|||||
+|||Collins, Aldrin Jr. and Amstrong|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_4|3|3|3|1|1|1||||||||
+|||Neil Armstrong, Edwin Aldrin Jr., Michael Collins|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F4Apollo11|3|3|3|1|1|1||||||||
+|||N. Armstrong, E. Aldrin Jr., M. Collins|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F4-apollo-mission|3|3|3|1|1|1||||||||
+|65|What was the original occupation of the inventor of Lego?|entrepreneur, carpenter, joiner|https://wikidata.metaphacts.com/resource/wd:Q364571|3|3|3|1|1|1|1|0.5833333333|0.7|||||
+|||Carpenter|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_65|1|3|1|1|0.3333333333|0.5||||||||
+|||carpenter|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F65occupationInventorOfLego|1|3|1|1|0.3333333333|0.5||||||||
+|||joiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F65-lego-inventor-occupation|2|3|2|1|0.6666666667|0.8||||||||
+|83|What movies does Jesse Eisenberg play in?|To Rome with Love, The Social Network, Zombieland, 30 Minutes or Less, The Emperor's Club, Adventureland, The Village, Now You See Me, Get Real,Camp Hope, Cursed, The Squid and the Whale, The Hunting Party, Roger Dodger, Solitary Man, Free Samples, 
+ Holy Rollers, The Education of Charlie Banks, Rio 2, The Double, The Living Wake, Night Moves, 
+ Why Stop Now, Batman v Superman: Dawn of Justice, American Ultra, Louder Than Bombs, 
+ Now You See Me: The Second Act, Justice League, Café Society|https://wikidata.metaphacts.com/resource/wd:Q219512|29|29|29|1|1|1|1|1|1|||||
 ||"a lot | see diagram"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_83|29|29|29|1|1|1||||||||
-||"To Rome with Love| The Social Network| Zombieland etc."|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83JesseEisenberg|29|29|29|1|1|1||||||||
-||30 different movies|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83-jesse-eisenberg-casting|29|29|29|1|1|1||||||||
+|||To Rome with Love, The Social Network, Zombieland etc.|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83JesseEisenberg|29|29|29|1|1|1||||||||
+|||30 different movies|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83-jesse-eisenberg-casting|29|29|29|1|1|1||||||||
+
 55|In which countries do people speak Japanese?|not clear for me|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_55|1|1|1|1|1|1|0.875|1|0.9166666667|||||
 ||"Japan| Republic of Knozo"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F55-japanese-language-official|1|1|2|0.5|1|0.6666666667||||||||
 ||||0|1|0|0|0|0||||||||
