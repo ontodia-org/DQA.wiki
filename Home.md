@@ -17,4 +17,4 @@
 
 [Randomly selected diagrmas for the second part of experiment](https://github.com/ontodia-org/DQA/tree/master/Diagram2)
 
-[qwe](https://github.com/ontodia-org/DQA/wiki/Questionnaries2)
+[Description of diagrams provided by users](https://github.com/ontodia-org/DQA/wiki/Questionnaries2)
