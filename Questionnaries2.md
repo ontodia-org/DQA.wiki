@@ -26,7 +26,7 @@ This it description of diagrams provided by users during the second experiment.
 |4||3|5|2|
 |40|||6|4|
 |37|9|||1|
-|TOTLE|16|10|53|31|
+|TOTAL|16|10|53|31|
 |PERCENTAGE|14.5%|9.1%|48.2%|28.2%|
 
 Total numer of diagrams' descriptions: 110
