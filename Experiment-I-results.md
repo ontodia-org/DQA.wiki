@@ -98,37 +98,27 @@
 |||a lot, see diagram|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_83|29|29|29|1|1|1||||||||
 |||To Rome with Love, The Social Network, Zombieland etc.|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83JesseEisenberg|29|29|29|1|1|1||||||||
 |||30 different movies|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83-jesse-eisenberg-casting|29|29|29|1|1|1||||||||
+|55|In which countries do people speak Japanese?|not clear for me|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_55|1|1|1|1|1|1|0.875|1|0.9166666667|||||
+|||Japan, Republic of Knozo|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F55-japanese-language-official|1|1|2|0.5|1|0.6666666667||||||||
+|||||0|1|0|0|0|0||||||||
+|||Japan|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F55Japanese|1|1|1|1|1|1||||||||
+|62|In which time zone is Rome?|UTC+01:00|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_62|1|1|1|1|1|1|1|1|1|||||
+|||UTC+1|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F62-rome-timezone|1|1|1|1|1|1||||||||
+|||UTC+01:00|https://wikidata.metaphacts.com/resource/wd:Q220|1|1|1|1|1|1||||||||
+|||UTC+01:00|https://wikidata.metaphacts.com/resource/wd:Q220|1|1|1|1|1|1||||||||
+|38|Show me all books in Asimov's Foundation series.|see link|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_38|10|10|10|1|1|1|1|1|1|||||
+|||10 books|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F38-asomov%27s-foundation|10|10|10|1|1|1||||||||
+|||Foundation, Prelude to Foundation, Foundation and Empire, Second Foundation, Foundation's Edge, Forward the Foundation, Foundation and Earth|https://wikidata.metaphacts.com/resource/wd:Q1564644|10|10|10|1|1|1||||||||
+|||Prelude to Foundation, Forward the Foundation etc.|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F38Asimov|10|10|10|1|1|1||||||||
+|75|How did Michael Jackson die?|Combined Drug Intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75_jacksonDeath|1|1|1|1|1|1|1|1|1|||||
+|||Combined drug intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75causeofdeath|1|1|1|1|1|1||||||||
+|||combined drug intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75|1|1|1|1|1|1||||||||
+|||combined drug intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75_MichaelJackson|1|1|1|1|1|1||||||||
+|93|Who was Vincent van Gogh inspired by?|Anton Mauve, Jean-François Millet|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93_IRA|2|2|2|1|1|1|0.375|0.5|0.4166666667|||||
+|||Gordon Bennett|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93inspiredby|0|2|1|0|0|0||||||||
+|||Outsider|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93_VincentVanGogh|0|2|1|0|0|0||||||||
+||Franz Mark, Theo van Doesburg|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVVG|2|2|4|0.5|1|0.6666666667||||||||
 
-55|In which countries do people speak Japanese?|not clear for me|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_55|1|1|1|1|1|1|0.875|1|0.9166666667|||||
-||"Japan| Republic of Knozo"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F55-japanese-language-official|1|1|2|0.5|1|0.6666666667||||||||
-||||0|1|0|0|0|0||||||||
-||Japan|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F55Japanese|1|1|1|1|1|1||||||||
-62|In which time zone is Rome?|UTC+01:00|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_62|1|1|1|1|1|1|1|1|1|||||
-||UTC+1|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F62-rome-timezone|1|1|1|1|1|1||||||||
-||UTC+01:00|https://wikidata.metaphacts.com/resource/wd:Q220|1|1|1|1|1|1||||||||
-||UTC+01:00|https://wikidata.metaphacts.com/resource/wd:Q220|1|1|1|1|1|1||||||||
-38|Show me all books in Asimov's Foundation series.|see link|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_38|10|10|10|1|1|1|1|1|1|||||
-||10 books|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F38-asomov%27s-foundation|10|10|10|1|1|1||||||||
-||"Foundation| Prelude to Foundation
- 
- Foundation and Empire
- 
- Second Foundation
- 
- Foundation's Edge
- 
- Forward the Foundation
- 
- Foundation and Earth"|https://wikidata.metaphacts.com/resource/wd:Q1564644|10|10|10|1|1|1||||||||
-||"Prelude to Foundation| Forward the Foundation etc."|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F38Asimov|10|10|10|1|1|1||||||||
-75|How did Michael Jackson die?|Combined Drug Intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75_jacksonDeath|1|1|1|1|1|1|1|1|1|||||
-||Combined drug intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75causeofdeath|1|1|1|1|1|1||||||||
-||combined drug intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75|1|1|1|1|1|1||||||||
-||combined drug intoxication|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F75_MichaelJackson|1|1|1|1|1|1||||||||
-93|Who was Vincent van Gogh inspired by?|"Anton Mauve| Jean-François Millet"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93_IRA|2|2|2|1|1|1|0.375|0.5|0.4166666667|||||
-||Gordon Bennett|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93inspiredby|0|2|1|0|0|0||||||||
-||Outsider|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93_VincentVanGogh|0|2|1|0|0|0||||||||
-||"Franz Mark| Theo van Doesburg"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVVG|2|2|4|0.5|1|0.6666666667||||||||
 88|Who is the son of Sonny and Cher?|Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88sonnycher|1|1|1|1|1|1|1|1|1|||||
 ||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88_AIR|1|1|1|1|1|1||||||||
 ||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88_SonnyCherSon|1|1|1|1|1|1||||||||
