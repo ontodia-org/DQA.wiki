@@ -1,3 +1,4 @@
+**CSV file**: 
 
 | Question id | The Question | Answer | Diagram link | Correct answers | Gold standard answers | Answers given | Precision | Recall | F-measure | Avg Precision | Avg Recall | Avg F-measure | | | Percentage | Total number of questions | Total number of diagrams |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +60,7 @@
 |||Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fsitecore|1|1|1|1|1|1||||||||
 |44|What is the full name of Prince Charles?|PRINCE OF WALES, PRINCE CHARLES, CHARLES MOUNTBATTEN-WINDSOR, CHARLES PHILIP ARTHUR GEORGE, CHARLES PHILIP ARTHUR GEORGE MOUNTBATTEN-WINDSOR, CHARLES WALES, CHARLES WINDSOR, HRH PRINCE CHARLES, THE PRINCE OF WALES, HRH THE PRINCE OF WALES, HRH THE PRINCE OF WALES, PRINCE CHARLES, THE PRINCE OF WALES, PRINCE OF WALES AND DUKE OF ROTHESAY CHARLES PHILIP ARTHUR GEORGE, PRINCE OF WALES CHARLES, THE DUKE OF CORNWALL, THE DUKE OF ROTHESAY|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn6|1|1|1|1|1|1|0.75|0.75|0.75|||||
 |||Charles II de Croÿ|https://wikidata.metaphacts.com/resource/wd:Q4723|0|1|1|0|0|0||||||||
-||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F44_What_is_the_full_name_of_Prince_Charles|1|1|1|1|1|1||||||||
+|||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F44_What_is_the_full_name_of_Prince_Charles|1|1|1|1|1|1||||||||
 |||Charles Philip Arthur George Mountbatten-Windsor|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcharles|1|1|1|1|1|1||||||||
 
 35|Which films did Stanley Kubrick direct?|(all films are listed)|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn9|16|16|16|1|1|1|1|1|1|||||
