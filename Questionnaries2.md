@@ -10,3 +10,23 @@ This it description of diagrams provided by users during the second experiment.
 * [User 8 results](https://github.com/ontodia-org/DQA/blob/master/Experiment2/Visual_test_8.pdf)
 * [User 9 results](https://github.com/ontodia-org/DQA/blob/master/Experiment2/Visual_test_9.pdf)
 * [User 10 results](https://github.com/ontodia-org/DQA/blob/master/Experiment2/Visual_test_10.pdf)
+
+## Data processing
+
+| Question ID | Incorrect | Correct but imprecise | Correct | Redundant	|
+| --- | --- | --- | --- | --- | --- | 
+|90|1|1|5|3|	
+|68|||8|2|
+|23||1|8|1|
+|50|3||3|4|
+|62|||6|4||
+|75|1|3|1|5|	
+|79||1|8|1|	
+|65|2|1|3|4|
+|4||3|5|2|
+|40|||6|4|
+|37|9|||1|
+||16|10|53|31|
+
+110
+	0.1454545455	0.09090909091	0.4818181818	0.2818181818	
