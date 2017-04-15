@@ -1,7 +1,6 @@
 
-|Question id|The Question|Answer|Diagram link|Correct answers|Gold standard answers|Answers given|Precision|Recall|F-measure|Avg Precision|Avg Recall|Avg F-measure|||Percentage|Total number of questions|Total number of diagrams|
-
-----------|------------|------|------------|---------------|-----|-----|-----|-----|-----|-----|-----|-----|---|---|-----|-----|-----|
+| Question id | The Question | Answer | Diagram link | Correct answers | Gold standard answers | Answers given | Precision | Recall | F-measure | Avg Precision | Avg Recall | Avg F-measure | | | Percentage | Total number of questions | Total number of diagrams |
+| ---------- | ------------ | ------ | ------------ | --------------- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | --- | --- | ----- | ----- | ----- |
 
 8|How many movies did Park Chan-wook direct?|17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FPark_Chan-wook_films|17|17|17|1|1|1|1|1|1||F-measure = 1|54.28571429|35|131
 ||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fq1|17|17|17|1|1|1|||||19|||
