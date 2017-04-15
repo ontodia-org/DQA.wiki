@@ -2,9 +2,9 @@
 | Question id | The Question | Answer | Diagram link | Correct answers | Gold standard answers | Answers given | Precision | Recall | F-measure | Avg Precision | Avg Recall | Avg F-measure | | | Percentage | Total number of questions | Total number of diagrams |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 8 | How many movies did Park Chan-wook direct? | 17 | https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FPark_Chan-wook_films | 17 | 17 | 17 | 1 | 1 | 1 | 1 | 1 | 1 | | F-measure = 1 | 54.28571429 | 35 | 131 |
+|||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fq1|17|17|17|1|1|1|||||19|||
+||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F8_-_kolchin|17|17|17|1|1|1|||||||||
 
-||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fq1|17|17|17|1|1|1|||||19|||
-||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F8_-_kolchin|17|17|17|1|1|1||||||||
 ||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F8|17|17|17|1|1|1|||||F-measure = 0|||
 24|How many people live in Poland?|||0|1|0|0|0|0|0.25|0.25|0.25||1|2.857142857||
 ||?||0|1|0|0|0|0||||||||
