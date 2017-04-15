@@ -6,9 +6,10 @@
 |||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F8_-_kolchin|17|17|17|1|1|1|||||||||
 |||17|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F8|17|17|17|1|1|1|||||F-measure = 0||||
 |24|How many people live in Poland?|||0|1|0|0|0|0|0.25|0.25|0.25||1|2.857142857||
-||?||0|1|0|0|0|0||||||||
+|||?||0|1|0|0|0|0||||||||
 |||No population property|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F24_PolandFail|0|1|1|0|0|0|||||F-measure > 0.5|||
 |||38483957|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fpoland|1|1|1|1|1|1|||||29|82.85714286||
+
 |86|Give me all South American countries.|12|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FSA|12|12|12|1|1|1|0.5|0.5|0.5|||||
 ||?||0|12|0|0|0|0||||||||
 ||11|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F86_southAmericaCountries|12|12|12|1|1|1||||||||
