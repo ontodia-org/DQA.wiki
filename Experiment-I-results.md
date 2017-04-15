@@ -117,33 +117,32 @@
 |93|Who was Vincent van Gogh inspired by?|Anton Mauve, Jean-François Millet|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93_IRA|2|2|2|1|1|1|0.375|0.5|0.4166666667|||||
 |||Gordon Bennett|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93inspiredby|0|2|1|0|0|0||||||||
 |||Outsider|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F93_VincentVanGogh|0|2|1|0|0|0||||||||
-||Franz Mark, Theo van Doesburg|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVVG|2|2|4|0.5|1|0.6666666667||||||||
-
-88|Who is the son of Sonny and Cher?|Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88sonnycher|1|1|1|1|1|1|1|1|1|||||
-||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88_AIR|1|1|1|1|1|1||||||||
-||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88_SonnyCherSon|1|1|1|1|1|1||||||||
-||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FSon|1|1|1|1|1|1||||||||
-43|Who is the mayor of Paris?|?||0|1|0|0|0|0|0.75|0.75|0.75|||||
-||Anne Hidalgo|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F43_AIR|1|1|1|1|1|1||||||||
-||Anne Hidalgo|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F43_MayorParis|1|1|1|1|1|1||||||||
-||Anne Hidalgo|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FParis|1|1|1|1|1|1||||||||
-96|What languages do they speak in Pakistan?|"Urdu| English"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fpakistan|2|2|2|1|1|1|1|1|1|||||
-||"English| Urdu"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F96_PakistanLanguages|2|2|2|1|1|1||||||||
-||"Urdu| English"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F96_AIR|2|2|2|1|1|1||||||||
-||"Urdu| Elglish"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F96languages|2|2|2|1|1|1||||||||
-91|What kind of music did Lou Reed play?|Rock music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F91rockmusic|1|1|1|1|1|1|1|1|1|||||
-||rock music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F91_AIR|1|1|1|1|1|1||||||||
-||rock music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F91_GenreLouReed|1|1|1|1|1|1||||||||
-||Rock Music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Flr|1|1|1|1|1|1||||||||
+|||Franz Mark, Theo van Doesburg|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVVG|2|2|4|0.5|1|0.6666666667||||||||
+|88|Who is the son of Sonny and Cher?|Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88sonnycher|1|1|1|1|1|1|1|1|1|||||
+|||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88_AIR|1|1|1|1|1|1||||||||
+|||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F88_SonnyCherSon|1|1|1|1|1|1||||||||
+|||Chaz Bono|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FSon|1|1|1|1|1|1||||||||
+|43|Who is the mayor of Paris?|?||0|1|0|0|0|0|0.75|0.75|0.75|||||
+|||Anne Hidalgo|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F43_AIR|1|1|1|1|1|1||||||||
+|||Anne Hidalgo|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F43_MayorParis|1|1|1|1|1|1||||||||
+|||Anne Hidalgo|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FParis|1|1|1|1|1|1||||||||
+|96|What languages do they speak in Pakistan?|Urdu, English|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fpakistan|2|2|2|1|1|1|1|1|1|||||
+|||English, Urdu|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F96_PakistanLanguages|2|2|2|1|1|1||||||||
+|||Urdu, English|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F96_AIR|2|2|2|1|1|1||||||||
+|||Urdu, Elglish|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F96languages|2|2|2|1|1|1||||||||
+|91|What kind of music did Lou Reed play?|Rock music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F91rockmusic|1|1|1|1|1|1|1|1|1|||||
+|||rock music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F91_AIR|1|1|1|1|1|1||||||||
+|||rock music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F91_GenreLouReed|1|1|1|1|1|1||||||||
+|||Rock Music|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Flr|1|1|1|1|1|1||||||||
 |||||||||||||||||
 |||||||||||||||||
 |||||||||||||||||
 |||||||||||||||||
-79|On which day is Columbus Day?|second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcol|1|1|1|1|1|1|1|1|1|||||
-||second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F79_ColumbusDay|1|1|1|1|1|1||||||||
-||second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F79_AIR|1|1|1|1|1|1||||||||
-||second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F79ColumbusDay|1|1|1|1|1|1||||||||
-58|Show me all Czech movies.|?||0|130|0|0|0|0|0.05681818182|0.009615384615|0.01644736842|||||
-||"Underground| Casino Royale| From Subway with Love and many others"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F58_AIR|5|130|22|0.2272727273|0.03846153846|0.06578947368||||||||
-||Category:Films shot in the Czech Republic|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F58_CzechMovies|0|130|0|0|0|0||||||||
-|||https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Ffilm|0|130|0|0|0|0||||||||
+|79|On which day is Columbus Day?|second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcol|1|1|1|1|1|1|1|1|1|||||
+|||second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F79_ColumbusDay|1|1|1|1|1|1||||||||
+|||second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F79_AIR|1|1|1|1|1|1||||||||
+|||second Monday in October|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F79ColumbusDay|1|1|1|1|1|1||||||||
+|58|Show me all Czech movies.|?||0|130|0|0|0|0|0.05681818182|0.009615384615|0.01644736842|||||
+|||Underground, Casino Royale, From Subway with Love and many others|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F58_AIR|5|130|22|0.2272727273|0.03846153846|0.06578947368||||||||
+|||Category:Films shot in the Czech Republic|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F58_CzechMovies|0|130|0|0|0|0||||||||
+||||https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Ffilm|0|130|0|0|0|0||||||||
