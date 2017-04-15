@@ -94,11 +94,8 @@
 |||Carpenter|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_65|1|3|1|1|0.3333333333|0.5||||||||
 |||carpenter|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F65occupationInventorOfLego|1|3|1|1|0.3333333333|0.5||||||||
 |||joiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F65-lego-inventor-occupation|2|3|2|1|0.6666666667|0.8||||||||
-|83|What movies does Jesse Eisenberg play in?|To Rome with Love, The Social Network, Zombieland, 30 Minutes or Less, The Emperor's Club, Adventureland, The Village, Now You See Me, Get Real,Camp Hope, Cursed, The Squid and the Whale, The Hunting Party, Roger Dodger, Solitary Man, Free Samples, 
- Holy Rollers, The Education of Charlie Banks, Rio 2, The Double, The Living Wake, Night Moves, 
- Why Stop Now, Batman v Superman: Dawn of Justice, American Ultra, Louder Than Bombs, 
- Now You See Me: The Second Act, Justice League, Café Society|https://wikidata.metaphacts.com/resource/wd:Q219512|29|29|29|1|1|1|1|1|1|||||
-||"a lot | see diagram"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_83|29|29|29|1|1|1||||||||
+|83|What movies does Jesse Eisenberg play in?|To Rome with Love, The Social Network, Zombieland, 30 Minutes or Less, The Emperor's Club, Adventureland, The Village, Now You See Me, Get Real,Camp Hope, Cursed, The Squid and the Whale, The Hunting Party, Roger Dodger, Solitary Man, Free Samples, Holy Rollers, The Education of Charlie Banks, Rio 2, The Double, The Living Wake, Night Moves, Why Stop Now, Batman v Superman: Dawn of Justice, American Ultra, Louder Than Bombs, Now You See Me: The Second Act, Justice League, Café Society|https://wikidata.metaphacts.com/resource/wd:Q219512|29|29|29|1|1|1|1|1|1|||||
+|||a lot, see diagram|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_QID_83|29|29|29|1|1|1||||||||
 |||To Rome with Love, The Social Network, Zombieland etc.|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83JesseEisenberg|29|29|29|1|1|1||||||||
 |||30 different movies|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F83-jesse-eisenberg-casting|29|29|29|1|1|1||||||||
 
