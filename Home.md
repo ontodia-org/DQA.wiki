@@ -16,3 +16,5 @@
 # Experiment part II
 
 [Randomly selected diagrmas for the second part of experiment](https://github.com/ontodia-org/DQA/tree/master/Diagram2)
+
+[qwe](https://github.com/ontodia-org/DQA/wiki/Questionnaries2)
