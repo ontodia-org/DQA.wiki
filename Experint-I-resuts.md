@@ -35,8 +35,8 @@
 |||Freiburg im Breisgau|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F132|1|1|1|1|1|1||||||||
 |1|Who was the doctoral supervisor of Albert Einstein?|Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1_-_kolchin|1|1|1|1|1|1|0.75|0.75|0.75|||||
 |||Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fak|1|1|1|1|1|1||||||||
-||Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1|1|1|1|1|1|1||||||||
-|||"Ernst Straus| Heinrich Friedrich Weber"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1_einstein_supervisor|0|1|2|0|0|0||||||||
+|||Alfred Kleiner|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1|1|1|1|1|1|1||||||||
+|||Ernst Straus, Heinrich Friedrich Weber|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F1_einstein_supervisor|0|1|2|0|0|0||||||||
 |34|How many grand-children did Jacques Cousteau have?|4|https://wikidata.metaphacts.com/resource/wd:Q83233|4|4|4|1|1|1|0.95|1|0.9722222222|||||
 |||4|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F34_diagram|4|4|4|1|1|1||||||||
 |||5|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F34_How_many_grand-children_did_Jacques_Cousteau_have|4|4|5|0.8|1|0.8888888889||||||||
@@ -49,19 +49,19 @@
 ||||https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F90_diagram|0|1|66|0|0|0||||||||
 |||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F90_Show_me_Hemingway%27s_autobiography.|0|1|0|0|0|0||||||||
 |||NA|NA|0|1|0|0|0|0||||||||
-
-68|Who wrote the Game of Thrones theme?|Ramin Djawadi|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn4|1|1|1|1|1|1|0.5|0.5|0.5|||||
-||Ramin Djawadi|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F68_diagram|1|1|1|1|1|1||||||||
-||-|-|0|1|0|0|0|0||||||||
-||G. R. R. Martin|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fgame_of_thrones|0|1|1|0|0|0||||||||
-30|What country is Sitecore from?|Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn5|1|1|1|1|1|1|1|1|1|||||
-||Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F30_digram|1|1|1|1|1|1||||||||
-||Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F30_What_country_is_Sitecore_from|1|1|1|1|1|1||||||||
-||Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fsitecore|1|1|1|1|1|1||||||||
-44|What is the full name of Prince Charles?|"PRINCE OF WALES | PRINCE CHARLES | CHARLES MOUNTBATTEN-WINDSOR | CHARLES PHILIP ARTHUR GEORGE | CHARLES PHILIP ARTHUR GEORGE MOUNTBATTEN-WINDSOR | CHARLES WALES | CHARLES WINDSOR | HRH PRINCE CHARLES| THE PRINCE OF WALES | HRH THE PRINCE OF WALES | HRH THE PRINCE OF WALES | PRINCE CHARLES| THE PRINCE OF WALES | PRINCE OF WALES AND DUKE OF ROTHESAY CHARLES PHILIP ARTHUR GEORGE | PRINCE OF WALES CHARLES | THE DUKE OF CORNWALL | THE DUKE OF ROTHESAY"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn6|1|1|1|1|1|1|0.75|0.75|0.75|||||
-||Charles II de Croÿ|https://wikidata.metaphacts.com/resource/wd:Q4723|0|1|1|0|0|0||||||||
+|68|Who wrote the Game of Thrones theme?|Ramin Djawadi|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn4|1|1|1|1|1|1|0.5|0.5|0.5|||||
+|||Ramin Djawadi|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F68_diagram|1|1|1|1|1|1||||||||
+|||-|-|0|1|0|0|0|0||||||||
+|||G. R. R. Martin|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fgame_of_thrones|0|1|1|0|0|0||||||||
+|30|What country is Sitecore from?|Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn5|1|1|1|1|1|1|1|1|1|||||
+|||Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F30_digram|1|1|1|1|1|1||||||||
+|||Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F30_What_country_is_Sitecore_from|1|1|1|1|1|1||||||||
+|||Denmark|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fsitecore|1|1|1|1|1|1||||||||
+|44|What is the full name of Prince Charles?|PRINCE OF WALES, PRINCE CHARLES, CHARLES MOUNTBATTEN-WINDSOR, CHARLES PHILIP ARTHUR GEORGE, CHARLES PHILIP ARTHUR GEORGE MOUNTBATTEN-WINDSOR, CHARLES WALES, CHARLES WINDSOR, HRH PRINCE CHARLES, THE PRINCE OF WALES, HRH THE PRINCE OF WALES, HRH THE PRINCE OF WALES, PRINCE CHARLES, THE PRINCE OF WALES, PRINCE OF WALES AND DUKE OF ROTHESAY CHARLES PHILIP ARTHUR GEORGE, PRINCE OF WALES CHARLES, THE DUKE OF CORNWALL, THE DUKE OF ROTHESAY|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn6|1|1|1|1|1|1|0.75|0.75|0.75|||||
+|||Charles II de Croÿ|https://wikidata.metaphacts.com/resource/wd:Q4723|0|1|1|0|0|0||||||||
 ||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F44_What_is_the_full_name_of_Prince_Charles|1|1|1|1|1|1||||||||
-||Charles Philip Arthur George Mountbatten-Windsor|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcharles|1|1|1|1|1|1||||||||
+|||Charles Philip Arthur George Mountbatten-Windsor|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcharles|1|1|1|1|1|1||||||||
+
 35|Which films did Stanley Kubrick direct?|(all films are listed)|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn9|16|16|16|1|1|1|1|1|1|||||
 ||16 movies|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F35_diagram|16|16|16|1|1|1||||||||
 ||16 films via the link|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F35_Which_films_did_Stanley_Kubrick_direct|16|16|16|1|1|1||||||||
