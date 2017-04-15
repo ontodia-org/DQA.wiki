@@ -1,4 +1,4 @@
-**CSV file**: 
+**[Download CSV File](https://github.com/ontodia-org/DQA/blob/master/Ontodia%20Evaluation%20Reporting%20file%20idea%20-%20Results.csv)**
 
 | Question id | The Question | Answer | Diagram link | Correct answers | Gold standard answers | Answers given | Precision | Recall | F-measure | Avg Precision | Avg Recall | Avg F-measure | | | Percentage | Total number of questions | Total number of diagrams |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
