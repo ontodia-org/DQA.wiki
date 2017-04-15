@@ -1,2 +1,2 @@
-This it description of diagrams provided by users during the send experiment.
+This it description of diagrams provided by users during the second experiment.
 
