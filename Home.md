@@ -6,7 +6,7 @@ https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.c
 
 [The instruction for test users](https://github.com/ontodia-org/DQA/wiki/Instruction-for-test-users)
 
-[Ontodia evaluation experiment questionnaires](www)
+[Ontodia evaluation experiment questionnaires](https://github.com/ontodia-org/DQA/wiki/Questionnaires1)
 
 [The diagram created by test users](https://github.com/ontodia-org/DQA/tree/master/diagrams)
 
