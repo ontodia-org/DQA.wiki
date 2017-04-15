@@ -1,3 +1,4 @@
+
 |Question id|The Question|Answer|Diagram link|Correct answers|Gold standard answers|Answers given|Precision|Recall|F-measure|Avg Precision|Avg Recall|Avg F-measure|||Percentage|Total number of questions|Total number of diagrams|
 
 ----------|------------|------|------------|---------------|-----|-----|-----|-----|-----|-----|-----|-----|---|---|-----|-----|-----|
