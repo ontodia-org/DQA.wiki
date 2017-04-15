@@ -3,6 +3,6 @@ https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.c
 (firefox is preferable for review this diagram)
 
 # Experiment part I
-##The instruction for test users
+## [The instruction for test users](https://github.com/ontodia-org/DQA/wiki/Instruction-for-test-users)
 
 # Experiment part II
