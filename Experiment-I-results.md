@@ -1,4 +1,4 @@
-**[Download CSV File](https://github.com/ontodia-org/DQA/blob/master/Ontodia%20Evaluation%20Reporting%20file%20idea%20-%20Results.csv)**
+## [Download CSV File of the table below](https://github.com/ontodia-org/DQA/blob/master/Ontodia%20Evaluation%20Reporting%20file%20idea%20-%20Results.csv)
 
 | Question id | The Question | Answer | Diagram link | Correct answers | Gold standard answers | Answers given | Precision | Recall | F-measure | Avg Precision | Avg Recall | Avg F-measure | | | Percentage | Total number of questions | Total number of diagrams |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -62,19 +62,19 @@
 |||Charles II de Croÿ|https://wikidata.metaphacts.com/resource/wd:Q4723|0|1|1|0|0|0||||||||
 |||-|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F44_What_is_the_full_name_of_Prince_Charles|1|1|1|1|1|1||||||||
 |||Charles Philip Arthur George Mountbatten-Windsor|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fcharles|1|1|1|1|1|1||||||||
+|35|Which films did Stanley Kubrick direct?|(all films are listed)|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn9|16|16|16|1|1|1|1|1|1|||||
+|||16 movies|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F35_diagram|16|16|16|1|1|1||||||||
+|||16 films via the link|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F35_Which_films_did_Stanley_Kubrick_direct|16|16|16|1|1|1||||||||
+|||Some 16 films|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fkubrick|16|16|16|1|1|1||||||||
+|40|In which city are the headquarters of the United Nations?|New York City|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn10|1|1|1|1|1|1|1|1|1|||||
+|||New York City|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F40_diagram|1|1|1|1|1|1||||||||
+|||NYC|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F40_In_which_city_are_the_headquarters_of_the_United_Nations%3F|1|1|1|1|1|1||||||||
+|||NYC|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FUN|1|1|1|1|1|1||||||||
+|23|Who created Family Guy?|Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fnr11|1|1|1|1|1|1|1|1|1|||||
+|||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F23_diagram|1|1|1|1|1|1||||||||
+|||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F23_Who_created_Family_Guy%3F|1|1|1|1|1|1||||||||
+|||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fpeter-this-is-ridiculous|1|1|1|1|1|1||||||||
 
-35|Which films did Stanley Kubrick direct?|(all films are listed)|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn9|16|16|16|1|1|1|1|1|1|||||
-||16 movies|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F35_diagram|16|16|16|1|1|1||||||||
-||16 films via the link|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F35_Which_films_did_Stanley_Kubrick_direct|16|16|16|1|1|1||||||||
-||Some 16 films|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fkubrick|16|16|16|1|1|1||||||||
-40|In which city are the headquarters of the United Nations?|New York City|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fn10|1|1|1|1|1|1|1|1|1|||||
-||New York City|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F40_diagram|1|1|1|1|1|1||||||||
-||NYC|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F40_In_which_city_are_the_headquarters_of_the_United_Nations%3F|1|1|1|1|1|1||||||||
-||NYC|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FUN|1|1|1|1|1|1||||||||
-23|Who created Family Guy?|Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fnr11|1|1|1|1|1|1|1|1|1|||||
-||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F23_diagram|1|1|1|1|1|1||||||||
-||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F23_Who_created_Family_Guy%3F|1|1|1|1|1|1||||||||
-||Seth MacFarlane|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2Fpeter-this-is-ridiculous|1|1|1|1|1|1||||||||
 50|How many moons does Mars have?|"Phobos| Deimos"|https://wikidata.metaphacts.com/resource/wd:Q111|2|2|2|1|1|1|1|1|1|||||
 ||2|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2FVW_Diagram_QId50|2|2|2|1|1|1||||||||
 ||"Phobos| Deimos"|https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.com%2Fcontainer%2FontodiaDiagramContainer%2F50|2|2|2|1|1|1||||||||
