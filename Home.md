@@ -4,6 +4,7 @@ https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.c
 
 # Experiment part I
 [The instruction for test users](https://github.com/ontodia-org/DQA/wiki/Instruction-for-test-users)
+
 [The diagram created by test users] (https://github.com/ontodia-org/DQA/tree/master/diagrams)
 
 # Experiment part II
