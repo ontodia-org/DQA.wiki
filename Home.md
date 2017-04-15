@@ -8,5 +8,5 @@ https://wikidata.metaphacts.com/resource/?uri=http%3A%2F%2Fwikidata.metaphacts.c
 
 [The diagram created by test users](https://github.com/ontodia-org/DQA/tree/master/diagrams)
 
-[Experiment I results](https://github.com/ontodia-org/DQA/wiki/Experiment-I-resuts)
+[Experiment I results](https://github.com/ontodia-org/DQA/wiki/Experiment-I-results)
 # Experiment part II
